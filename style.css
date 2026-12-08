@@ -1,0 +1,422 @@
+:root {
+    --main-color: #1f2a5c;
+    --bg-color: #eef1f6;
+    --form-color: #dcdcdc;
+    --line-color: #cccccc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--bg-color);
+}
+
+/* header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background-color: white;
+    border-bottom: 1px solid var(--line-color);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: var(--main-color);
+}
+
+.logo i {
+    font-size: 30px;
+    margin-right: 8px;
+}
+
+.logo p {
+    margin: 0;
+    font-weight: bold;
+}
+
+.logo span {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+nav a {
+    color: var(--main-color);
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav .active {
+    background-color: var(--main-color);
+    color: white;
+    padding: 6px 10px;
+}
+
+/* contact section */
+.contact-us {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.touch-in {
+    width: 49%;
+}
+
+.contact-form {
+    width: 49%;
+}
+
+.title {
+    width: 100%;
+    margin: 0;
+    padding: 8px;
+    background-color: var(--main-color);
+    color: white;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* left part */
+.boxes {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: white;
+    padding: 10px;
+}
+
+.box {
+    width: 50%;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+.line-right {
+    border-right: 1px solid var(--line-color);
+}
+
+.line-bottom {
+    border-bottom: 1px solid var(--line-color);
+}
+
+.box i {
+    font-size: 22px;
+    color: var(--main-color);
+}
+
+.box h3 {
+    color: var(--main-color);
+    margin: 10px 0;
+}
+
+.box p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* right part */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: var(--form-color);
+    padding: 15px;
+}
+
+.input-box {
+    position: relative;
+    width: 48%;
+    margin-bottom: 12px;
+}
+
+.input-box i {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-size: 12px;
+    color: var(--main-color);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px 8px 8px 30px;
+    border: 1px solid var(--line-color);
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    padding-left: 10px;
+    margin-bottom: 12px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border: 1px solid var(--main-color);
+}
+
+button {
+    margin: 10px auto 0;
+    padding: 8px 28px;
+    background-color: var(--main-color);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button i {
+    margin-left: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: var(--main-color);
+    color: white;
+    font-size: 13px;
+}
+
+/* mobile */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .contact-us {
+        flex-direction: column;
+    }
+
+    .touch-in, .contact-form {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .input-box {
+        width: 100%;
+    }
+}
+
+
+/* ===== other pages ===== */
+
+/* page width */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* big blue box at the top of a page */
+.banner {
+    background-color: var(--main-color);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.banner h1 {
+    margin: 0 0 10px;
+    font-size: 36px;
+}
+
+.banner p {
+    margin: 0 0 20px;
+    font-size: 16px;
+}
+
+/* buttons that are links */
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: white;
+    color: var(--main-color);
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.btn-blue {
+    background-color: var(--main-color);
+    color: white;
+}
+
+/* white box with text */
+.card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: var(--main-color);
+    margin-top: 0;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card i {
+    font-size: 30px;
+    color: var(--main-color);
+}
+
+/* cards next to each other */
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.col-3 {
+    width: 32%;
+}
+
+.col-2 {
+    width: 49%;
+}
+
+.col-4 {
+    width: 24%;
+    text-align: center;
+}
+
+.section-title {
+    color: var(--main-color);
+    text-align: center;
+}
+
+/* numbers on the home page */
+.card .number {
+    font-size: 30px;
+    font-weight: bold;
+    color: var(--main-color);
+    margin: 10px 0 0;
+}
+
+/* progress bar for projects */
+.bar {
+    background-color: var(--form-color);
+    height: 12px;
+    margin: 10px 0;
+}
+
+.bar-fill {
+    background-color: var(--main-color);
+    height: 12px;
+}
+
+.card .small {
+    font-size: 13px;
+    color: #555555;
+}
+
+/* lists and forms on volunteer and donate pages */
+.card ul {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    color: var(--main-color);
+    margin: 12px 0 5px;
+}
+
+.card input, .card select, .card textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--line-color);
+    font-family: Arial, sans-serif;
+}
+
+/* forms inside a card are normal (not like the contact form) */
+.card form {
+    display: block;
+    background-color: white;
+    padding: 0;
+}
+
+.choice {
+    display: inline-block;
+    font-weight: normal;
+    color: black;
+    margin-right: 15px;
+}
+
+.choice input {
+    width: auto;
+}
+
+/* button on its own line, with a white icon */
+.card button {
+    display: block;
+    margin: 20px 0 0;
+}
+
+.card button i {
+    font-size: 14px;
+    color: white;
+}
+
+.note {
+    background-color: #fff4cc;
+    padding: 10px;
+    font-size: 13px;
+}
+
+/* pictures */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+/* home banner with a photo behind the blue */
+.banner-home {
+    background-image: linear-gradient(rgba(31, 42, 92, 0.8), rgba(31, 42, 92, 0.8)), url("images/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 20px;
+}
+
+/* mobile for the other pages */
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .col-2, .col-3, .col-4 {
+        width: 100%;
+    }
+
+    .banner h1 {
+        font-size: 26px;
+    }
+}

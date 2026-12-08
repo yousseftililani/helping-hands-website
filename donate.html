@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Helping Hands</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+            <p>Helping Hands <br> <span>Foundation</span></p>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="mission.html">Our Mission</a>
+            <a href="projects.html">Projects</a>
+            <a href="volunteer.html">Volunteer</a>
+            <a href="donate.html" class="active">Donate</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <h1>Make a Donation</h1>
+        <p>Every lira helps a family in need.</p>
+    </section>
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- left: what your money does -->
+            <div class="card col-2">
+                <img src="images/donate.jpg" alt="Bags full of donated food">
+                <h3>What Your Gift Can Do</h3>
+                <p><b>100 TL</b> - a school bag full of books for one child</p>
+                <p><b>250 TL</b> - a warm winter coat for a child</p>
+                <p><b>500 TL</b> - a food pack for a family for one month</p>
+                <p><b>1,000 TL</b> - clean water for a whole family for a year</p>
+                <p class="small">100% of your donation goes to the project you choose.</p>
+            </div>
+
+            <!-- right: donation form -->
+            <div class="card col-2">
+                <h3>Your Donation</h3>
+                <form>
+                    <label>Amount</label>
+                    <label class="choice"><input type="radio" name="amount"> 100 TL</label>
+                    <label class="choice"><input type="radio" name="amount" checked> 250 TL</label>
+                    <label class="choice"><input type="radio" name="amount"> 500 TL</label>
+                    <label class="choice"><input type="radio" name="amount"> 1,000 TL</label>
+
+                    <label for="other">Other amount (TL)</label>
+                    <input type="number" id="other" min="1">
+
+                    <label>How often?</label>
+                    <label class="choice"><input type="radio" name="often" checked> One time</label>
+                    <label class="choice"><input type="radio" name="often"> Every month</label>
+
+                    <label for="project">Project</label>
+                    <select id="project">
+                        <option>Where it is needed most</option>
+                        <option>Winter Clothes Drive</option>
+                        <option>Clean Water Wells</option>
+                        <option>School Books for Kids</option>
+                        <option>Food Packs for Families</option>
+                    </select>
+
+                    <label for="dname">Your Name</label>
+                    <input type="text" id="dname">
+
+                    <label for="demail">Email *</label>
+                    <input type="email" id="demail" required>
+
+                    <label class="choice"><input type="checkbox"> Keep my donation anonymous</label>
+
+                    <button type="submit">Donate <i class="fa-solid fa-heart"></i></button>
+                </form>
+                <p class="note">This is a practice website. No real payment is taken.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Helping Hands Foundation 2026</p>
+    </footer>
+
+</body>
+</html>
