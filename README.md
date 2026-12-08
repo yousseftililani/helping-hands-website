@@ -2,6 +2,8 @@
 
 A simple practice website for a charity, made with HTML and CSS only.
 
+**Live site:** https://yousseftililani.github.io/helping-hands-website/
+
 ## Pages
 
 - `index.html` - Home
