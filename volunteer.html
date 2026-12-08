@@ -1,92 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Volunteer - Helping Hands</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <div class="logo">
-            <i class="fa-solid fa-hand-holding-heart"></i>
-            <p>Helping Hands <br> <span>Foundation</span></p>
-        </div>
+        <h1>Helping Hands Foundation</h1>
         <nav>
             <a href="index.html">Home</a>
             <a href="mission.html">Our Mission</a>
             <a href="projects.html">Projects</a>
-            <a href="volunteer.html" class="active">Volunteer</a>
+            <a href="volunteer.html">Volunteer</a>
             <a href="donate.html">Donate</a>
             <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
-    <section class="banner">
-        <h1>Become a Volunteer</h1>
-        <p>Give a few hours of your time and change someone's life.</p>
-    </section>
+    <div class="banner">
+        <h2>Become a Volunteer</h2>
+        <p>Give some of your time and help a family.</p>
+    </div>
 
-    <div class="container">
+    <div class="main">
 
-        <div class="row">
+        <div class="box">
+            <img src="images/volunteer.jpg" alt="Volunteers with boxes">
+            <h2>How You Can Help</h2>
+            <ul>
+                <li>Packing food packs</li>
+                <li>Sorting winter clothes</li>
+                <li>Helping children with homework</li>
+                <li>Delivering packs to families</li>
+            </ul>
+        </div>
 
-            <!-- left: what volunteers do -->
-            <div class="card col-2">
-                <img src="images/volunteer.jpg" alt="Volunteers standing next to boxes of donations">
-                <h3>How You Can Help</h3>
-                <ul>
-                    <li>Packing food packs at our centre</li>
-                    <li>Collecting and sorting winter clothes</li>
-                    <li>Helping children with homework</li>
-                    <li>Driving to deliver packs to families</li>
-                    <li>Taking photos and posting on social media</li>
-                </ul>
+        <div class="box">
+            <h2>Join Us</h2>
+            <form>
+                <p>Full Name</p>
+                <input type="text" class="field">
 
-                <h3>What You Get</h3>
-                <ul>
-                    <li>A volunteer certificate</li>
-                    <li>New friends and new skills</li>
-                    <li>The good feeling of helping others</li>
-                </ul>
-            </div>
+                <p>Email</p>
+                <input type="email" class="field">
 
-            <!-- right: form -->
-            <div class="card col-2">
-                <h3>Join Us</h3>
-                <form>
-                    <label for="name">Full Name *</label>
-                    <input type="text" id="name" required>
+                <p>Phone</p>
+                <input type="text" class="field">
 
-                    <label for="email">Email *</label>
-                    <input type="email" id="email" required>
+                <p>What would you like to do?</p>
+                <select class="field">
+                    <option>Packing food packs</option>
+                    <option>Sorting clothes</option>
+                    <option>Helping children</option>
+                    <option>Delivering packs</option>
+                </select>
 
-                    <label for="phone">Phone</label>
-                    <input type="tel" id="phone">
+                <p>Tell us about yourself</p>
+                <textarea rows="4" class="field"></textarea>
 
-                    <label for="role">What would you like to do?</label>
-                    <select id="role">
-                        <option>Packing food packs</option>
-                        <option>Sorting clothes</option>
-                        <option>Helping children</option>
-                        <option>Driving and delivery</option>
-                        <option>Social media</option>
-                    </select>
-
-                    <label>When can you help?</label>
-                    <label class="choice"><input type="checkbox"> Weekdays</label>
-                    <label class="choice"><input type="checkbox"> Weekends</label>
-                    <label class="choice"><input type="checkbox"> Evenings</label>
-
-                    <label for="about">Tell us about yourself</label>
-                    <textarea id="about" rows="4"></textarea>
-
-                    <button type="submit">Send <i class="fa-solid fa-paper-plane"></i></button>
-                </form>
-            </div>
-
+                <button type="submit">Send</button>
+            </form>
         </div>
 
     </div>

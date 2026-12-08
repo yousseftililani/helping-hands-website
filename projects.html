@@ -1,86 +1,72 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects - Helping Hands</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <div class="logo">
-            <i class="fa-solid fa-hand-holding-heart"></i>
-            <p>Helping Hands <br> <span>Foundation</span></p>
-        </div>
+        <h1>Helping Hands Foundation</h1>
         <nav>
             <a href="index.html">Home</a>
             <a href="mission.html">Our Mission</a>
-            <a href="projects.html" class="active">Projects</a>
+            <a href="projects.html">Projects</a>
             <a href="volunteer.html">Volunteer</a>
             <a href="donate.html">Donate</a>
             <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
-    <section class="banner">
-        <h1>Our Projects</h1>
-        <p>See what we are working on and how close we are to each goal.</p>
-    </section>
+    <div class="banner">
+        <h2>Our Projects</h2>
+        <p>See how much money we have for each project.</p>
+    </div>
 
-    <div class="container">
+    <div class="main">
 
-        <div class="row">
-            <div class="card col-2">
-                <img src="images/winter.jpg" alt="Warm socks and knitted hats">
-                <h3>Winter Clothes Drive</h3>
-                <p>Warm coats, blankets and shoes for children and families before the cold winter months.</p>
-                <div class="bar">
-                    <div class="bar-fill" style="width: 64%;"></div>
-                </div>
-                <p class="small">32,000 TL raised of 50,000 TL</p>
-                <a href="donate.html" class="btn btn-blue">Donate</a>
+        <div class="box">
+            <img src="images/winter.jpg" alt="Warm hats and socks">
+            <h2>Winter Clothes Drive</h2>
+            <p>Warm coats and blankets for children before the winter.</p>
+            <div class="bar">
+                <div class="fill" style="width: 64%;"></div>
             </div>
-            <div class="card col-2">
-                <img src="images/water.jpg" alt="Children next to a water pump in a village">
-                <h3>Clean Water Wells</h3>
-                <p>Building water wells in villages so families do not have to walk for hours to get clean water.</p>
-                <div class="bar">
-                    <div class="bar-fill" style="width: 45%;"></div>
-                </div>
-                <p class="small">54,000 TL raised of 120,000 TL</p>
-                <a href="donate.html" class="btn btn-blue">Donate</a>
-            </div>
+            <p>32,000 TL of 50,000 TL</p>
         </div>
 
-        <div class="row">
-            <div class="card col-2">
-                <img src="images/books.jpg" alt="A child reading a book">
-                <h3>School Books for Kids</h3>
-                <p>Books, notebooks and school bags for children whose families can not pay for them.</p>
-                <div class="bar">
-                    <div class="bar-fill" style="width: 80%;"></div>
-                </div>
-                <p class="small">24,000 TL raised of 30,000 TL</p>
-                <a href="donate.html" class="btn btn-blue">Donate</a>
+        <div class="box">
+            <img src="images/water.jpg" alt="Children next to a water pump">
+            <h2>Clean Water Wells</h2>
+            <p>Water wells for villages, so families have clean water.</p>
+            <div class="bar">
+                <div class="fill" style="width: 45%;"></div>
             </div>
-            <div class="card col-2">
-                <img src="images/food.jpg" alt="Volunteers packing food into bags">
-                <h3>Food Packs for Families</h3>
-                <p>A monthly food pack with rice, pasta, oil, lentils and more for families in need.</p>
-                <div class="bar">
-                    <div class="bar-fill" style="width: 52%;"></div>
-                </div>
-                <p class="small">39,000 TL raised of 75,000 TL</p>
-                <a href="donate.html" class="btn btn-blue">Donate</a>
-            </div>
+            <p>54,000 TL of 120,000 TL</p>
         </div>
 
-        <!-- finished project -->
-        <div class="card">
-            <h3><i class="fa-solid fa-circle-check"></i> Finished: Earthquake Support 2025</h3>
-            <p>Thanks to you we raised 200,000 TL and gave tents, food and medicine to families after the earthquake.</p>
+        <div class="box">
+            <img src="images/books.jpg" alt="A child reading a book">
+            <h2>School Books for Kids</h2>
+            <p>Books and school bags for children.</p>
+            <div class="bar">
+                <div class="fill" style="width: 80%;"></div>
+            </div>
+            <p>24,000 TL of 30,000 TL</p>
+        </div>
+
+        <div class="box">
+            <img src="images/food.jpg" alt="Volunteers packing food">
+            <h2>Food Packs for Families</h2>
+            <p>A food pack every month for families in need.</p>
+            <div class="bar">
+                <div class="fill" style="width: 52%;"></div>
+            </div>
+            <p>39,000 TL of 75,000 TL</p>
+            <br>
+            <a href="donate.html" class="button">Donate</a>
         </div>
 
     </div>

@@ -1,94 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Donate - Helping Hands</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <div class="logo">
-            <i class="fa-solid fa-hand-holding-heart"></i>
-            <p>Helping Hands <br> <span>Foundation</span></p>
-        </div>
+        <h1>Helping Hands Foundation</h1>
         <nav>
             <a href="index.html">Home</a>
             <a href="mission.html">Our Mission</a>
             <a href="projects.html">Projects</a>
             <a href="volunteer.html">Volunteer</a>
-            <a href="donate.html" class="active">Donate</a>
+            <a href="donate.html">Donate</a>
             <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
-    <section class="banner">
-        <h1>Make a Donation</h1>
-        <p>Every lira helps a family in need.</p>
-    </section>
+    <div class="banner">
+        <h2>Make a Donation</h2>
+        <p>Every lira helps a family.</p>
+    </div>
 
-    <div class="container">
+    <div class="main">
 
-        <div class="row">
+        <div class="box">
+            <img src="images/donate.jpg" alt="Bags of food">
+            <h2>What Your Money Can Do</h2>
+            <p><b>100 TL</b> - books for one child</p>
+            <p><b>250 TL</b> - a winter coat for a child</p>
+            <p><b>500 TL</b> - food for a family for one month</p>
+        </div>
 
-            <!-- left: what your money does -->
-            <div class="card col-2">
-                <img src="images/donate.jpg" alt="Bags full of donated food">
-                <h3>What Your Gift Can Do</h3>
-                <p><b>100 TL</b> - a school bag full of books for one child</p>
-                <p><b>250 TL</b> - a warm winter coat for a child</p>
-                <p><b>500 TL</b> - a food pack for a family for one month</p>
-                <p><b>1,000 TL</b> - clean water for a whole family for a year</p>
-                <p class="small">100% of your donation goes to the project you choose.</p>
-            </div>
+        <div class="box">
+            <h2>Your Donation</h2>
+            <form>
+                <p>Amount</p>
+                <input type="radio" name="amount"> 100 TL
+                <input type="radio" name="amount"> 250 TL
+                <input type="radio" name="amount"> 500 TL
 
-            <!-- right: donation form -->
-            <div class="card col-2">
-                <h3>Your Donation</h3>
-                <form>
-                    <label>Amount</label>
-                    <label class="choice"><input type="radio" name="amount"> 100 TL</label>
-                    <label class="choice"><input type="radio" name="amount" checked> 250 TL</label>
-                    <label class="choice"><input type="radio" name="amount"> 500 TL</label>
-                    <label class="choice"><input type="radio" name="amount"> 1,000 TL</label>
+                <p>Project</p>
+                <select class="field">
+                    <option>Winter Clothes Drive</option>
+                    <option>Clean Water Wells</option>
+                    <option>School Books for Kids</option>
+                    <option>Food Packs for Families</option>
+                </select>
 
-                    <label for="other">Other amount (TL)</label>
-                    <input type="number" id="other" min="1">
+                <p>Your Name</p>
+                <input type="text" class="field">
 
-                    <label>How often?</label>
-                    <label class="choice"><input type="radio" name="often" checked> One time</label>
-                    <label class="choice"><input type="radio" name="often"> Every month</label>
+                <p>Email</p>
+                <input type="email" class="field">
 
-                    <label for="project">Project</label>
-                    <select id="project">
-                        <option>Where it is needed most</option>
-                        <option>Winter Clothes Drive</option>
-                        <option>Clean Water Wells</option>
-                        <option>School Books for Kids</option>
-                        <option>Food Packs for Families</option>
-                    </select>
-
-                    <label for="dname">Your Name</label>
-                    <input type="text" id="dname">
-
-                    <label for="demail">Email *</label>
-                    <input type="email" id="demail" required>
-
-                    <label class="choice"><input type="checkbox"> Keep my donation anonymous</label>
-
-                    <button type="submit">Donate <i class="fa-solid fa-heart"></i></button>
-                </form>
-                <p class="note">This is a practice website. No real payment is taken.</p>
-            </div>
-
+                <button type="submit">Donate</button>
+            </form>
+            <p>This is a practice website. No real money is taken.</p>
         </div>
 
     </div>
 
     <footer>
-        <p>Helping Hands Foundation 2026 by Mohamed youssef tililani </p>
+        <p>Helping Hands Foundation 2026 by Mohamed youssef tililani</p>
     </footer>
 
 </body>
